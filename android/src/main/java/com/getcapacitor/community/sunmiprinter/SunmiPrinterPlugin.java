@@ -45,7 +45,7 @@ public class SunmiPrinterPlugin extends Plugin {
         super.load();
 
         boolean bindOnLoad = getConfig().getBoolean("bindOnLoad", true);
-        if(bindOnLoad) {
+        if (bindOnLoad) {
             try {
                 bindSunmiPrinterService();
             } catch (InnerPrinterException e) {
